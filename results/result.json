@@ -1,0 +1,17 @@
+{
+ "name": "mmb_hemis",
+ "group": "MM_B",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, above the reference",
+ "metric": "mean test mAP (RGB-D, RGB only, depth only)",
+ "value": 0.8401,
+ "chance": 0.6776,
+ "first10_loss": 0.3699,
+ "last10_loss": 0.02729,
+ "gpu_h": 0.007,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-30 13:29",
+ "notes": "HeMIS (Havaei et al. 2016): modality-specific encoders, abstraction layer = mean and variance of the present modalities' feature maps (variance 0 with one modality), fusion conv + head; 3000 train / 1000 test frames, presence [0.8880000114440918, 0.23399999737739563, 0.1550000011920929]; per condition [0.894, 0.841, 0.785], reference [0.881, 0.708, 0.444]; seed 777"
+}
